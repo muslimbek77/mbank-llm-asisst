@@ -27,6 +27,7 @@ Sun’iy intellekt asosida ishlaydigan bank tizimlari uchun ma’lumotlar tahlil
 
    * Veb interfeys: [http://localhost:5000](http://localhost:5000)
    * API hujjatlar: [http://localhost:5000/docs](http://localhost:5000/docs)
+   * Demo server: [http://pytech.uz](http://pytech.uz)
 
 ## 💻 Foydalanish
 
@@ -61,3 +62,5 @@ docker-compose up --build
 * `sql_generator.py` – tabiiy til → SQL
 * `query_executor.py` – so‘rov bajarish
 * `excel_exporter.py` – Excel hisobot
+
+❓ Demo havolani README’da **doimiy ishlaydigan public server** sifatida qoldirmoqchimisiz yoki faqat test uchun vaqtincha qo‘shaylikmi?
